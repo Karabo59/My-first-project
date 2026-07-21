@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Data outputs (logged test results can get large; keep repo light)
+data/*.csv
+data/*.png
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Arduino build artifacts
+firmware/**/build/
